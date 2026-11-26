@@ -23,7 +23,7 @@
       "favicon": "./assets/favicon.png"
     },
     "experiments": {
-      "baseUrl": "/civinity-android"
+      "baseUrl": "/CiviNity11"
     }
   }
 }
